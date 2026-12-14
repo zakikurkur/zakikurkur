@@ -1,20 +1,103 @@
-# 💫 About Me:
-Hello Friend
-call me JEK
-# Colorblind person
 
+<!--
+  GitHub Profile README
+  Dark Developer - Terminal Style
+-->
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/zakio.zakio.7) 
+<h1 align="center">Hello, World! 👋</h1>
+<h1 align="center">I'm Colorblind person</h1>
+<h3 align="center">
+  <code>Beginner Web Developer</code>
+</h3>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![XFCE](https://img.shields.io/badge/XFCE-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=zakikurkur&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=zakikurkur&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=zakikurkur&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=4ADE80&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Learning+HTML%2C+CSS+%26+JavaScript;Building+my+first+web+projects;Always+learning+something+new!" alt="Typing SVG" />
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=zakikurkur&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## `> whoami`
+
+```bash
+$ whoami
+
+A beginner web developer passionate about
+learning, creating, and exploring the world
+of web development.
+
+$ current_status
+
+Learning Web Development 🚀
+Building projects and improving my skills.
+```
+
+- 🎵 Working on a **Lyrics Website**
+- 🔧 Learning Git and GitHub
+- 🎯 Goal: Become a better developer every day
+
+---
+
+## `> tech_stack`
+
+### Languages & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML CSS JavaScript" />
+</p>
+
+### Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git GitHub VS Code" />
+</p>
+
+---
+
+## `> featured_projects`
+
+### 🎵 Lyrics Generator
+
+```bash
+Project: Lyrics Website
+Status : In Development
+Stack  : HTML | CSS | JavaScript
+```
+
+A website project focused on displaying and exploring song lyrics.
+
+- Building a user-friendly interface.
+- Practicing frontend development.
+- Improving my HTML, CSS, and JavaScript skills.
+
+---
+
+## `> github_stats`
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zakikurkur&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zakikurkur&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=zakikurkur&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## `> connect_with_me`
+
+<p>
+  <a href="https://github.com/zakikurkur">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <code>while(alive) { learn(); build(); improve(); }</code>
+</p>
+
+<h3 align="center">
+  Thanks for visiting my profile! 🚀
+</h3>
