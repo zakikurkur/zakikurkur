@@ -1,6 +1,6 @@
 # 💫 About Me:
 Hello Friend
-# =============== Colorblind person =====================
+# Colorblind person
 
 
 ## 🌐 Socials:
