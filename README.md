@@ -51,6 +51,10 @@ Building projects and improving my skills.
   <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git GitHub VS Code" />
 </p>
 
+### Operating System
+<p>
+  <img src="https://skillicons.dev/icons?i=debian,ubuntu,windows" alt="Linux and Windows" />
+</p>
 ---
 
 ## `> featured_projects`
